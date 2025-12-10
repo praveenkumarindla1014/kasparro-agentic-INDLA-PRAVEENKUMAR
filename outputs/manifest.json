@@ -1,0 +1,16 @@
+{
+  "manifest": [
+    {
+      "file": "product_page.json",
+      "sha256": "d4d1fbf09ffac02788971084ad93f2e97d1b47bbb820b581958a39b6f95754f6"
+    },
+    {
+      "file": "faq.json",
+      "sha256": "6d23de34ad55936cdd931340472cb00c0abd6a44151dfea1263d8edeade6b0e5"
+    },
+    {
+      "file": "comparison_page.json",
+      "sha256": "7f3a160f2f620cfa11ca5300a9dc39b1e5e570c973b3cb2dda129316634ca247"
+    }
+  ]
+}
